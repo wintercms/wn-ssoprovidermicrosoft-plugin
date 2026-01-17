@@ -1,0 +1,28 @@
+{
+    "name": "winter/wn-ssoprovidermicrosoft-plugin",
+    "type": "winter-plugin",
+    "description": "Microsoft 365 and Azure AD authentication provider for Winter.SSO",
+    "homepage": "https://github.com/wintercms/wn-ssoprovidermicrosoft-plugin",
+    "keywords": ["winter", "wintercms", "laravel", "socialite", "sso", "oauth", "microsoft", "azure ad", "entra ID"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Luke Towers",
+            "email": "wintercms@luketowers.ca"
+        },
+        {
+            "name": "Winter CMS Maintainers",
+            "homepage": "https://wintercms.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/wintercms/wn-ssoprovidermicrosoft-plugin/issues",
+        "discord": "https://discord.gg/D5MFSPH6Ux",
+        "source": "https://github.com/wintercms/wn-ssoprovidermicrosoft-plugin"
+    },
+    "require": {
+        "winter/wn-sso-plugin": "dev-main",
+        "socialiteproviders/microsoft": "^4.3"
+    }
+}
